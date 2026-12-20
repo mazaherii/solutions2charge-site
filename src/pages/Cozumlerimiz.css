@@ -1,0 +1,23 @@
+/* Kart ölçüleri canlıdan: 560px genişlik, 20px köşe, 0 0 20px %20 gölge; sol %70 (25px iç boşluk), sağ %30 ikon 148px. */
+.cz { padding: 60px 0 5px; }
+.cz-izgara { display: grid; grid-template-columns: 1fr 1fr; align-items: start; row-gap: 5px; }
+.cz-kart { margin: 30px; display: flex; border-radius: 20px; box-shadow: 0 0 20px rgba(0,0,0,.2); background: #fff; }
+.cz-sol { width: 70%; padding: 25px; }
+.cz-sag { width: 30%; padding: 10px; }
+.cz-sag img { width: 148px; height: 148px; border-radius: 5px; }
+.cz-baslik { font-size: 30px; font-weight: 600; line-height: 30px; letter-spacing: -0.6px; margin-bottom: 20px; }
+.cz-baslik a:hover { color: var(--koyu-mavi); }
+.cz-liste { padding-left: 40px; margin-bottom: 36px; }
+.cz-liste li { font-size: 15px; font-weight: 400; line-height: 27px; }
+.cz-detay { display: inline-block; margin-left: 25px; font-family: var(--baslik); font-size: 15px; font-weight: 600; line-height: 15px; color: #003555; }
+.cz-detay:hover { color: var(--mavi); }
+@media (max-width: 767px) {
+  .cz { padding: 50px 0 5px; }
+  .cz-izgara { grid-template-columns: 1fr; row-gap: 30px; }
+  .cz-kart { margin: 30px 20px; flex-direction: column; }
+  .cz-baslik { font-size: 22px; line-height: 26px; }
+  .cz-sag img { flex: none; }
+  .cz-sol, .cz-sag { width: 100%; }
+  .cz-sag { padding: 10px 10px 40px; display: flex; justify-content: center; }
+  .cz-sag img { width: 228px; height: 228px; }
+}

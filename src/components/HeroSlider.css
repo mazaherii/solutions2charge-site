@@ -1,0 +1,77 @@
+/* Manşet: katman konumları Revolution ayarlarından (x: sol 51px, y: ortaya göre; mobilde üstten ve ortalı). */
+.manset { position: relative; overflow: hidden; background: #0b1a2b; }
+.manset-slayt { position: absolute; inset: 0; visibility: hidden; }
+.manset-slayt.aktif, .manset-slayt.onceki { visibility: visible; }
+.manset-zemin { position: absolute; inset: 0; overflow: hidden; }
+.manset-sutun { position: absolute; top: 0; height: 100%; width: calc(20% + 1px); overflow: hidden; }
+/* Her sütun görselin kendi dilimini gösterir. */
+.manset-dilim { position: absolute; top: 0; height: 100%; width: 500%; background-size: cover; background-position: center; background-repeat: no-repeat; }
+.manset-slayt.aktif .manset-sutun { animation: sutun-in .9s cubic-bezier(.65,0,.35,1) both; }
+@keyframes sutun-in { from { transform: translateY(-100%); } to { transform: none; } }
+.manset-izgara { position: absolute; left: 50%; top: 0; transform-origin: top center; font-family: 'Roboto', sans-serif; }
+.manset-izgara > * { position: absolute; }
+
+.m-satir1 { color: #fff; font-weight: 700; white-space: nowrap; }
+.m-satir2 { color: #fff; font-weight: 500; white-space: nowrap; }
+.m-metin { color: #8e8e93; }
+.sev-3 .m-metin { color: #e5dfde; }
+.m-dugme { display: flex; align-items: center; justify-content: center; gap: 8px; border-radius: 5px; font-weight: 700; text-align: center; transition: background-color .2s, color .2s; }
+.m-dugme svg { width: 0; height: 14px; opacity: 0; transition: width .2s, opacity .2s; }
+.m-dugme:hover svg { width: 9px; opacity: 1; }
+.m-incele { background: #0065a1; color: #fff; }
+.m-iletisim { background: #fff; color: #0065a1; }
+.m-dugme:hover { background: #033e8a; color: #fff; }
+
+/* Masaüstü ve tablet seviyeleri: sola yaslı, dikeyde ortaya göre. */
+.sev-0 .m-satir1, .sev-1 .m-satir1, .sev-2 .m-satir1 { left: 51px; top: 50%; }
+.sev-0 .m-satir1 { font-size: 40px; line-height: 80px; transform: translateY(calc(-50% - 101px)); }
+.sev-0 .m-satir2 { left: 51px; top: 50%; font-size: 45px; line-height: 46px; transform: translateY(calc(-50% - 50px)); }
+.sev-0 .m-metin { left: 51px; top: 50%; width: 390px; font-size: 17px; line-height: 23px; transform: translateY(calc(-50% + 29px)); }
+.sev-0 .m-dugme { top: 50%; width: 200px; padding: 10px; font-size: 18px; line-height: 36px; transform: translateY(calc(-50% + 125px)); }
+.sev-0 .m-incele { left: 50px; }
+.sev-0 .m-iletisim { left: 260px; }
+
+.sev-1 .m-satir1 { left: 40px; font-size: 52px; line-height: 60px; transform: translateY(calc(-50% - 106px)); }
+.sev-1 .m-satir2 { left: 40px; top: 50%; font-size: 50px; line-height: 52px; transform: translateY(calc(-50% - 56px)); }
+.sev-1 .m-metin { left: 40px; top: 50%; width: 439px; font-size: 20px; line-height: 28px; transform: translateY(calc(-50% + 41px)); }
+.sev-1 .m-dugme { top: 50%; width: 190px; padding: 10px; font-size: 18px; line-height: 30px; transform: translateY(calc(-50% + 125px)); }
+.sev-1 .m-incele { left: 40px; }
+.sev-1 .m-iletisim { left: 240px; }
+
+.sev-2 .m-satir1 { left: 30px; font-size: 37px; line-height: 46px; transform: translateY(calc(-50% - 100px)); }
+.sev-2 .m-satir2 { left: 30px; top: 50%; font-size: 35px; line-height: 38px; transform: translateY(calc(-50% - 60px)); }
+.sev-2 .m-metin { left: 30px; top: 50%; width: 446px; font-size: 19px; line-height: 26px; transform: translateY(calc(-50% + 21px)); }
+.sev-2 .m-dugme { top: 50%; padding: 15px 8px; font-size: 18px; line-height: 22px; transform: translateY(calc(-50% + 110px)); }
+.sev-2 .m-incele { left: 30px; width: 164px; }
+.sev-2 .m-iletisim { left: 203px; width: 211px; }
+
+/* Mobil seviye (480x600 ızgara): üstten, ortalı. */
+.sev-3 .m-satir1, .sev-3 .m-satir2, .sev-3 .m-metin { left: 50%; transform: translateX(-50%); text-align: center; }
+.sev-3 .m-satir1 { top: 73px; font-size: 36px; line-height: 50px; }
+.sev-3 .m-satir2 { top: 127px; font-size: 35px; line-height: 30px; }
+.sev-3 .m-metin { top: 280px; width: 405px; font-size: 18px; line-height: 24px; }
+.sev-3 .m-dugme { top: 370px; width: 190px; padding: 10px 4px 10px 10px; font-size: 20px; line-height: 34px; }
+.sev-3 .m-incele { left: calc(50% - 95px - 95px); }
+.sev-3 .m-iletisim { left: calc(50% + 105px - 95px); }
+
+/* Katmanların giriş hareketleri (Revolution kare ayarları). */
+.manset-slayt.aktif .m-satir1, .manset-slayt.aktif .m-metin { animation: yukaridan .6s cubic-bezier(.45,0,.55,1) 1.2s both; }
+.manset-slayt.aktif .m-satir2 { animation: soldan .5s cubic-bezier(.55,0,1,.45) 1.5s both; }
+.manset-slayt.aktif .m-dugme { animation: buyu .6s cubic-bezier(.45,0,.55,1) 2.1s both; }
+@keyframes yukaridan { from { opacity: 0; margin-top: -50px; } to { opacity: 1; margin-top: 0; } }
+@keyframes soldan { from { opacity: 0; clip-path: inset(0 100% 0 0); } to { opacity: 1; clip-path: inset(0 0 0 0); } }
+@keyframes buyu { from { opacity: 0; scale: .8; } to { opacity: 1; scale: 1; } }
+.manset-slayt.onceki .manset-izgara { opacity: 0; transition: opacity .3s; }
+
+/* Oklar: canlıdaki "ares2", fare üzerindeyken görünür. */
+.manset-ok { position: absolute; top: 50%; z-index: 5; width: 40px; height: 40px; margin-top: -20px; border: 0; border-radius: 50%; background: rgba(255,255,255,.75); color: #333; display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity .3s, background .3s; }
+.manset-ok svg { width: 10px; height: 16px; }
+.manset-ok.sol { left: 30px; }
+.manset-ok.sol svg { transform: scaleX(-1); }
+.manset-ok.sag { right: 30px; }
+.manset:hover .manset-ok { opacity: 1; }
+.manset-ok:hover { background: #fff; }
+
+.manset-cubuk { position: absolute; left: 0; bottom: 0; height: 5px; width: 100%; background: #aae2ff; z-index: 6; transform-origin: left; animation: cubuk linear both; }
+@keyframes cubuk { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@media (prefers-reduced-motion: reduce) { .manset-slayt.aktif * { animation: none !important; } }

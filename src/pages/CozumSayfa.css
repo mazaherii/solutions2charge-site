@@ -1,0 +1,55 @@
+/* Çözüm sayfası ölçüleri canlıdan: ikon 228px (%20 sütun), başlık 48px, onay listesi 35x29 ikon, paragraflar 15/27. */
+.cs-ust { padding: 60px 0 40px; }
+.cs-ust-ic { display: flex; align-items: flex-start; }
+.cs-ikon { width: 20%; padding: 10px; }
+.cs-ikon img { width: 228px; height: 228px; border-radius: 5px; }
+.cs-govde { width: 80%; padding: 10px; }
+.cs-baslik { font-size: 48px; font-weight: 600; line-height: 48px; letter-spacing: -0.96px; margin-bottom: 20px; }
+.cs-liste { list-style: none; padding: 0; margin: 0 0 36px; }
+.cs-liste li { display: flex; align-items: center; min-height: 29.3px; font-size: 16px; font-weight: 500; line-height: 19px; }
+.cs-tik { width: 35px; height: 29px; flex: none; margin-right: 14px; }
+.cs-logo { width: 35px; height: 18px; flex: none; margin-right: 14px; }
+.cs-metin p { font-size: 15px; font-weight: 400; line-height: 27px; margin-bottom: 16px; }
+.cs-metin p:last-child { margin-bottom: 0; }
+
+.cs-urun-ic { display: flex; align-items: center; min-height: 600px; }
+.cs-urun.ters .cs-urun-ic { flex-direction: row-reverse; }
+.cs-urun:nth-of-type(odd) { padding: 30px 0; }
+.cs-urun-gorsel { width: 50%; padding: 10px 10px 20px; }
+.cs-urun-gorsel .gorsel-kutu.beyaz { background: #fff; }
+.cs-urun-metin { width: 50%; padding: 31px; }
+.cs-urun-ad { font-size: 30px; font-weight: 600; line-height: 38.4px; letter-spacing: -0.6px; margin-bottom: 20px; }
+.cs-urun-metin p { font-family: var(--baslik); font-size: 16px; font-weight: 500; line-height: 28.8px; letter-spacing: -0.32px; margin-bottom: 36px; }
+.cs-urun-metin .ok-baglanti { margin-bottom: 10px; }
+
+.cs-kurulum { padding: 40px 0 40px; }
+.cs-kurulum-ic { display: flex; padding: 10px 10px 40px; }
+.cs-kurulum-gorsel, .cs-kurulum-kol { width: 50%; display: flex; align-items: center; padding: 5%; }
+.cs-kurulum-gorsel { padding: 31px; }
+.cs-kurulum-gorsel img { width: 100%; border-radius: 10px; }
+.cs-kurulum-kol { padding: 0; }
+.cs-kurulum-kart { position: relative; margin: 25px; width: 100%; align-self: stretch; display: flex; flex-direction: column; justify-content: center; padding: 15%; border-radius: 10px; overflow: hidden; background: #f8f9fa url(/upl/2022/10/ins-1.jpg) no-repeat; background-size: contain; }
+.cs-kart-ortu { position: absolute; inset: 0; background: #06101c; opacity: .3; }
+.cs-kurulum-kart h3 { position: relative; font-size: 36px; font-weight: 600; line-height: 46.08px; letter-spacing: -0.72px; color: #fff; margin-bottom: 20px; }
+.cs-kurulum-kart h3 .ince { font-weight: 400; }
+.cs-kurulum-kart p { position: relative; font-size: 16px; font-weight: 500; line-height: 28.8px; color: #f8f9fa; }
+
+.cs-bakim { padding: 10px 0 20px; }
+.cs-bakim .kap { display: flex; justify-content: center; padding: 61px 10px; }
+.cs-bakim img { width: 572px; border-radius: 10px; }
+
+@media (max-width: 767px) {
+  .cs-ust { padding: 40px 0 20px; }
+  .cs-ust-ic { flex-direction: column; }
+  .cs-ikon, .cs-govde { width: 100%; padding: 10px; }
+  .cs-ikon img { width: 228px; height: 228px; margin: 0 auto; }
+  .cs-urun-ic, .cs-urun.ters .cs-urun-ic { flex-direction: column; min-height: 0; }
+  .cs-urun.ters .cs-urun-ic { flex-direction: column-reverse; }
+  .cs-urun-gorsel, .cs-urun-metin { width: 100%; }
+  .cs-urun-metin { padding: 20px; }
+  .cs-urun-gorsel .gorsel-kutu { height: 360px; }
+  .cs-kurulum-ic { flex-direction: column; padding: 10px; }
+  .cs-kurulum-gorsel, .cs-kurulum-kol { width: 100%; }
+  .cs-kurulum-gorsel { padding: 20px; }
+  .cs-bakim .kap { padding: 20px; }
+}

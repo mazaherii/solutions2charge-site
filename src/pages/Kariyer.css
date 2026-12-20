@@ -1,0 +1,27 @@
+/* Kariyer: canlıda bu sayfanın stil dosyası eksik olduğu için başlık beyaz zemin üzerinde görünmüyordu; diğer iç sayfalardaki koyu fotoğraflı şeritle düzeltildi. Form ölçüleri canlıdan. */
+.kr-ust { position: relative; background: #06101c url(/upl/2023/05/HE2-2000x750-1.jpg) center / cover no-repeat; padding: 70px 10px 60px; text-align: center; }
+.kr-ust-ic { position: relative; }
+.kr-baslik { font-size: 36px; line-height: 46.08px; letter-spacing: -0.72px; color: #fff; margin-bottom: 20px; }
+.kr-baslik span { display: block; font-weight: 600; }
+.kr-baslik .ince { font-weight: 400; }
+.kr-alt { font-family: var(--baslik); font-size: 20px; font-weight: 500; line-height: 32px; letter-spacing: -0.4px; color: #fff; }
+
+.kr-form-bolum { padding: 40px 0 30px; }
+.kr-ic { padding: 10px; }
+.kr-h5 { font-size: 24px; font-weight: 600; line-height: 30.72px; letter-spacing: -0.48px; margin-bottom: 20px; }
+.kr-satir { display: flex; }
+.kr-sol, .kr-form { width: 50%; padding: 10px; }
+.kr-h6 { font-size: 18px; line-height: 23px; letter-spacing: -0.36px; color: #6c757d; margin: 3px 0 26px; }
+.kr-not { font-size: 11px; font-weight: 600; line-height: 19.8px; color: #c44040; }
+.kr-form input[type=file] { display: block; width: 100%; height: 35px; font-size: 16px; color: var(--metin); }
+.kr-form input[type=file]::file-selector-button { font: inherit; margin-right: 8px; padding: 2px 8px; border: 1px solid #ced4da; border-radius: 3px; background: #f8f9fa; cursor: pointer; }
+.kr-form button { display: flex; align-items: center; justify-content: center; gap: 5px; width: 100%; height: 40px; border: 0; border-radius: 3px; background: #69727d; color: #fff; font: 400 15px/15px var(--govde); padding: 0 24px; transition: background .2s; }
+.kr-form button svg { width: 15px; height: 15px; }
+.kr-form button:hover { background: var(--mavi); }
+.kr-durum { margin-top: 12px; padding: 10px 14px; border-radius: 4px; font-size: 15px; line-height: 24px; }
+.kr-durum.iyi { background: #e6f4ea; color: #1e6b34; }
+.kr-durum.kotu { background: #fdecea; color: #a12a1f; }
+@media (max-width: 767px) {
+  .kr-satir { flex-direction: column; }
+  .kr-sol, .kr-form { width: 100%; }
+}

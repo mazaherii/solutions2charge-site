@@ -1,0 +1,31 @@
+/* Biz Kimiz? ölçüleri canlıdan: bloklar 80px üst / 40px alt, 40px iç boşluk; görseller 540x460, 10px köşe; sayılar 72px mavi. */
+.hk-blok { padding: 66px 0 40px; }
+.hk-sayilar + .hk-blok { padding: 20px 0 60px; }
+.hk-blok-ic { display: flex; align-items: center; }
+.hk-blok-ic.ters { flex-direction: row-reverse; }
+.hk-metin { width: 50%; padding: 40px; }
+.hk-gorsel { width: 50%; padding: 10px; }
+.hk-gorsel img { width: 540px; height: 460px; max-width: 100%; object-fit: cover; border-radius: 10px; }
+.hk-blok-ic.ters .hk-gorsel { display: flex; justify-content: flex-start; }
+.hk-h2 { font-size: 48px; font-weight: 600; line-height: 61.44px; letter-spacing: -0.96px; margin-bottom: 20px; }
+.hk-metin p { font-size: 16px; font-weight: 500; line-height: 28.8px; margin-bottom: 16px; }
+.hk-bilgi { display: inline-block; margin-top: 4px; font-family: var(--baslik); font-size: 15px; font-weight: 600; line-height: 15px; color: #003555; }
+.hk-bilgi:hover { color: var(--mavi); }
+
+.hk-sayilar { background: #f8f9fa; padding: 0 0 80px; }
+.hk-sayilar-ic { display: grid; grid-template-columns: repeat(3, 1fr); padding-top: 70px; }
+.hk-sayi { padding: 10px; text-align: center; }
+.hk-rakam { font-family: var(--baslik); font-size: 72px; font-weight: 600; line-height: 90px; letter-spacing: -1.44px; color: var(--mavi); margin-bottom: 0; }
+.hk-sayi h6 { font-size: 18px; line-height: 23px; letter-spacing: -0.36px; }
+
+@media (max-width: 767px) {
+  .hk-blok { padding: 60px 0 30px; }
+  .hk-sayilar + .hk-blok { padding: 20px 0 40px; }
+  .hk-blok-ic { flex-direction: column; }
+  .hk-blok-ic.ters { flex-direction: column-reverse; }
+  .hk-metin, .hk-gorsel { width: 100%; }
+  .hk-metin { padding: 20px; }
+  .hk-sayilar { padding-bottom: 40px; }
+  .hk-sayilar-ic { grid-template-columns: 1fr; padding-top: 30px; gap: 0; }
+  .hk-rakam { font-size: 54px; line-height: 70px; }
+}

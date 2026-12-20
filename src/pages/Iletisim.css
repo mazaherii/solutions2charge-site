@@ -1,0 +1,70 @@
+/* İletişim ölçüleri canlıdan: başlık 450px, kartlar beyaz 10px köşe 0 1px 5px gölge, form alanları #f8f9fa 4px köşe, harita 590px 15px köşe. */
+.ik-ust { position: relative; background: #0065a1 url(/upl/2023/07/S2C-Iletisim-2000x750-1.jpg) center / cover no-repeat; padding: 40px 0; }
+.ik-ust-ortu { position: absolute; inset: 0; background: #01060c; opacity: .55; }
+.ik-ust-ic { position: relative; padding: 10px; }
+.ik-ust-satir { display: flex; }
+.ik-ust-sol, .ik-ust-sag { width: 50%; padding: 10px; }
+.ik-baslik { font-size: 48px; font-weight: 600; line-height: 61.44px; letter-spacing: -0.96px; color: #fff; margin-bottom: 20px; }
+.ik-alt { font-size: 20px; font-weight: 500; line-height: 32px; color: #ced4da; padding-bottom: 10px; }
+.ik-ust-sag { display: flex; flex-direction: column; align-items: flex-end; justify-content: center; }
+.ik-takip { font-family: var(--baslik); font-size: 16px; font-weight: 600; line-height: 28.8px; letter-spacing: -0.32px; color: #fff; margin-bottom: 16px; }
+.ik-sosyal { display: flex; }
+.ik-sosyal a { padding: 0 8px; color: #adb5bd; transition: color .2s, transform .2s; }
+.ik-sosyal a:last-child { padding-right: 0; }
+.ik-sosyal a:hover { color: #fff; transform: translateY(-3px); }
+.ik-sosyal svg { width: 28px; height: 28px; display: block; }
+
+.ik-kartlar { display: grid; grid-template-columns: repeat(3, 1fr); }
+.ik-sutun { padding: 10px; display: flex; flex-direction: column; gap: 16px; align-items: stretch; }
+.ik-kart { display: flex; align-items: flex-start; gap: 16px; background: #fff; border-radius: 10px; box-shadow: 0 1px 5px rgba(0,0,0,.15); transition: box-shadow .3s, transform .3s; }
+a.ik-kart:hover { box-shadow: 0 8px 25px rgba(0,0,0,.15); transform: translateY(-2px); }
+.ik-ikon { color: var(--lacivert); flex: none; }
+.ik-ikon svg { width: 40px; height: 40px; display: block; }
+.ik-kart h6 { font-size: 18px; line-height: 23px; letter-spacing: -0.36px; }
+.ik-deger { display: block; font-size: 16px; font-weight: 600; line-height: 28.8px; color: var(--mavi); }
+.ik-satir { display: block; }
+.k-tel { padding: 15px 30px 10px; }
+.k-fax { padding: 11px 30px 6px; }
+.k-fax .ik-ikon svg { width: 30px; height: 30px; }
+.k-eposta { padding: 15px 30px 57px; }
+.k-eposta h6, .k-adres h6 { padding-top: 8px; }
+.k-eposta .ik-deger { padding-top: 30px; }
+.k-adres { padding: 15px 30px 28px; }
+.k-adres .ik-deger { padding-top: 10px; }
+
+.ik-form-bolum { padding: 45px 0 80px; }
+.ik-form-ic { display: flex; }
+.ik-form-sol, .ik-harita { width: 50%; padding: 10px; }
+.ik-h3 { font-size: 36px; font-weight: 600; line-height: 46.08px; letter-spacing: -0.72px; padding-top: 20px; margin-bottom: 20px; }
+.ik-aciklama { font-size: 16px; font-weight: 500; line-height: 28.8px; margin-bottom: 36px; }
+.ik-form { display: flex; flex-direction: column; padding-top: 20px; }
+.ik-ikili { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.ik-form label { display: block; font-size: 16px; font-weight: 500; line-height: 28.8px; color: #181818; margin-bottom: 13px; }
+.ik-form input, .ik-form textarea { display: block; width: 100%; margin-top: 5px; padding: 9px 18px; border: 0; border-radius: 4px; background: #f8f9fa; font: 500 14px/25.2px var(--govde); color: var(--metin); outline: none; transition: box-shadow .2s; }
+.ik-form input { height: 43px; }
+.ik-form textarea { height: 119px; resize: vertical; }
+.ik-form input:focus, .ik-form textarea:focus { box-shadow: 0 0 0 2px rgba(0,101,161,.35); }
+.ik-form input::placeholder, .ik-form textarea::placeholder { color: #adb5bd; }
+.ik-form button { margin-top: 11px; height: 51px; border: 0; border-radius: 4.8px; background: var(--mavi); color: #fff; font: 600 18px/27px var(--govde); padding: 12px 32px; transition: background .2s; }
+.ik-form button:hover { background: var(--koyu-mavi); }
+.ik-form button:disabled { opacity: .7; cursor: wait; }
+.ik-durum { margin-top: 14px; padding: 10px 14px; border-radius: 4px; font-size: 15px; line-height: 24px; }
+.ik-durum.iyi { background: #e6f4ea; color: #1e6b34; }
+.ik-durum.kotu { background: #fdecea; color: #a12a1f; }
+.ik-harita { padding-top: 33px; }
+.ik-harita iframe { width: 100%; height: 590px; border: 0; border-radius: 15px; display: block; }
+
+@media (max-width: 1024px) {
+  .ik-kartlar { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 767px) {
+  .ik-ust-satir { flex-direction: column; }
+  .ik-ust-sol, .ik-ust-sag { width: 100%; }
+  .ik-ust-sag { align-items: flex-end; }
+  .ik-kartlar { grid-template-columns: 1fr; }
+  .ik-form-bolum { padding: 30px 10px 40px; }
+  .ik-form-ic { flex-direction: column; }
+  .ik-form-sol, .ik-harita { width: 100%; }
+  .ik-ikili { grid-template-columns: 1fr; gap: 0; }
+  .ik-harita iframe { height: 590px; }
+}

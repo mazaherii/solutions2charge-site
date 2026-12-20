@@ -1,0 +1,77 @@
+/* Ortak renkler, yazı tipleri, kap ve düğmeler. Değerler canlı WordPress sitesinden (pixfort Essentials + Elementor) ölçüldü. */
+:root {
+  --lacivert: #010730;   /* başlıklar (Elementor birincil) */
+  --mavi: #0065a1;       /* üst menü, ana düğme (ikincil) */
+  --koyu-mavi: #033e8a;  /* bağlantı düğmeleri */
+  --metin: #495057;
+  --yesil: #007300;
+  --gri: #878787;
+  --baslik: 'Roboto Condensed', sans-serif;
+  --govde: 'Roboto', sans-serif;
+  --lexend: 'Lexend Deca', sans-serif;
+  --ust-h: 67px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: var(--govde);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.8;
+  color: var(--metin);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+img, video { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3, h4, h5, h6 { margin: 0; font-family: var(--baslik); font-weight: 600; color: var(--lacivert); }
+p { margin: 0; }
+ul { margin: 0; }
+button { font: inherit; cursor: pointer; }
+
+/* Elementor kutulu bölüm: 1240 içerik + sütun iç boşluğu 10px. */
+.kap { width: 100%; max-width: 1240px; margin: 0 auto; }
+@media (max-width: 1024px) { .kap { max-width: 1024px; } }
+
+/* "Detaylı Bilgi" türü bağlantı düğmesi (Lexend Deca 18/600, koyu mavi, sağda daire ok). */
+.ok-baglanti { display: inline-flex; align-items: center; gap: 10px; padding: 10px 0; font-family: var(--lexend); font-size: 18px; font-weight: 600; line-height: 18px; color: var(--koyu-mavi); transition: color .2s; }
+.ok-baglanti svg { width: 18px; height: 18px; flex: none; transition: transform .2s; }
+.ok-baglanti:hover { color: var(--mavi); }
+.ok-baglanti:hover svg { transform: translateX(3px); }
+
+/* Kaydırınca beliren öğeler (canlıdaki fade-in-up). */
+.belir { opacity: 0; transform: translateY(30px); transition: opacity .8s ease, transform .8s ease; }
+.belir.gorundu { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .belir { opacity: 1; transform: none; transition: none; } }
+
+.kayan-kap { display: inline-block; overflow: hidden; vertical-align: top; }
+.kayan-k { display: inline-block; transform: translateY(100%); transition: transform .6s cubic-bezier(.2,.8,.2,1); }
+.kayan.gorundu .kayan-k { transform: none; }
+@media (prefers-reduced-motion: reduce) { .kayan-k { transform: none; transition: none; } }
+
+/* Görsel kutu: 0.3rem köşe, üzerine gelince görsel yavaşça büyür. */
+.gorsel-kutu { position: relative; border-radius: 4.8px; overflow: hidden; height: var(--gk-h); background: #010730; }
+.gorsel-kutu img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s cubic-bezier(.2,.8,.2,1); }
+.gorsel-kutu:hover img { transform: scale(1.06); }
+
+/* İç sayfa başlık şeridi: 323px, koyu örtü, ortalı iki satır başlık (Roboto Condensed 48px). */
+.sayfa-basligi { position: relative; background: #06101c center / cover no-repeat; padding: 30px 0; min-height: 323px; display: flex; align-items: center; justify-content: center; }
+.sb-ortu { position: absolute; inset: 0; background: #01060c; }
+.sb-baslik { position: relative; text-align: center; font-size: 48px; line-height: 61.44px; letter-spacing: -0.96px; color: #fff; padding: 0 10px; }
+.sb-ince { font-weight: 400; display: block; }
+.sb-kalin { font-weight: 600; display: block; }
+@media (max-width: 767px) {
+  .sayfa-basligi { min-height: 0; padding: 100px 0; }
+  .sb-baslik { font-size: 36px; line-height: 46px; }
+}
+
+/* Tema başlıkları 992px altında küçülür (pixfort: h2 1.8rem, h3 1.4625rem, h4 1.40625rem, h6 1.06875rem; satır 1.28). */
+@media (max-width: 992px) {
+  .t-h2 { font-size: 28.8px !important; line-height: 1.28 !important; letter-spacing: -0.576px !important; }
+  .t-h3 { font-size: 23.4px !important; line-height: 1.28 !important; letter-spacing: -0.468px !important; }
+  .t-h4 { font-size: 22.5px !important; line-height: 1.28 !important; letter-spacing: -0.45px !important; }
+  .t-h6 { font-size: 17.1px !important; line-height: 1.28 !important; letter-spacing: -0.342px !important; }
+}

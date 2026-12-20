@@ -1,0 +1,20 @@
+/* Altbilgi ölçüleri canlıdan: 40px üst boşluk, sütunlar %20 / %19 / %38 / %23, bağlantılar Roboto 14/400 #878787, satır aralığı ~48px. */
+.alt { background: #fff; }
+.alt-ic { max-width: 1240px; margin: 0 auto; padding-top: 40px; display: grid; grid-template-columns: 20% 19% 38% 23%; }
+.alt-sut { padding: 10px; display: flex; flex-direction: column; align-items: flex-start; }
+.alt-logo img { height: 40px; width: auto; }
+.alt-sut h6 { font-size: 18px; font-weight: 600; line-height: 23px; letter-spacing: -0.36px; color: var(--lacivert); margin: 17px 0 18px; }
+.alt-sut a { display: inline-flex; align-items: center; gap: 5px; font-size: 14px; font-weight: 400; line-height: 14px; color: var(--gri); padding: 0; margin-bottom: 34.5px; transition: color .2s; }
+.alt-sut a:hover { color: var(--koyu-mavi); }
+.alt-ok { width: 7px; height: 14px; flex: none; }
+.alt-sut a:last-child { margin-bottom: 0; }
+.alt-telif { text-align: center; font-size: 16px; font-weight: 600; line-height: 28.8px; color: var(--metin); padding: 50px 10px 10px; }
+
+@media (max-width: 767px) {
+  .alt-ic { grid-template-columns: 1fr; padding: 40px 20px 0; }
+  .alt-sut { padding: 10px; }
+  .alt-logo { margin-bottom: 40px; }
+  .alt-sut h6 { margin-bottom: 18px; }
+  .alt-urun a { text-align: center; }
+  .alt-telif { text-align: left; padding: 30px 20px 20px; }
+}
