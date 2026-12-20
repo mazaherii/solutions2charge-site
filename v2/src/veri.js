@@ -1,18 +1,20 @@
 // v2'ye özgü veri: yeni görseller, çözüm ve ürün özetleri. Asıl içerik ../../src/data altında, kök sürümle ortak.
 import { cozumler as kokCozumler } from '../../src/data/site'
 
-// Görseller: eski sitenin kendi fotoğrafları (/upl, yayında /s2c/upl).
+// Görseller: saha fotoğrafları eski siteden (/upl, yayında /s2c/upl); diğerleri gerçek XCharge ürünleri referans alınarak
+// doğal ışıkta üretildi (Faynimagen, Solutions to Charge), v2/public/img altında webp.
+const img = (ad) => `${import.meta.env.BASE_URL}img/${ad}.webp`
 export const foto = {
-  manset1: '/upl/2023/05/slider-new-1.jpeg',
-  manset2: '/upl/2023/05/slider-new-2.jpeg',
-  sehir: '/upl/2023/05/HE-2000x750-1.jpg',
-  dijital: '/upl/2023/05/HE2-2000x750-1.jpg',
-  istasyonlar: '/upl/2023/05/HE3-2000x750-1.jpg',
-  iletisim: '/upl/2023/07/S2C-Iletisim-2000x750-1.jpg',
-  arac: '/upl/2023/05/G1-540x460-1.jpg',
-  sarj: '/upl/2023/05/G2-540x460-1.jpg',
-  veri: '/upl/2023/05/G3-540x460-1.jpg',
-  ag: '/upl/2023/05/G4-540x460-1.jpg',
+  manset1: img('manset1'),
+  manset2: img('manset2'),
+  sehir: img('sehir'),
+  dijital: img('dijital'),
+  istasyonlar: img('istasyonlar'),
+  iletisim: img('iletisim'),
+  arac: img('arac'),
+  sarj: img('sarj'),
+  veri: img('veri'),
+  ag: img('ag'),
   kurulum: '/upl/2022/10/ins-colored-1.jpg',
   bakim: '/upl/2022/10/ins-colored-2.jpg',
 }
