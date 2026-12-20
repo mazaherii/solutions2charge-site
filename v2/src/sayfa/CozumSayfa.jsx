@@ -5,6 +5,7 @@ import { cozumMetin } from '../../../src/data/cozumMetin'
 import { Belir, BolumBaslik, IletisimBandi, SayfaUst } from '../bilesen/Ortak'
 import { cozumler, urunKartlari } from '../veri'
 import { UrunKarti } from './Anasayfa'
+import CozumIkon from '../bilesen/CozumIkon'
 import './Cozum.css'
 
 const ekGorsel = { kurulum: '/upl/2022/10/ins-colored-1.jpg', 'bakim-ve-onarim': '/upl/2022/10/ins-colored-2.jpg' }
@@ -73,7 +74,7 @@ export default function CozumSayfa() {
             {digerleri.map((x, i) => (
               <Belir key={x.yol} gecikme={i * 60}>
                 <Link to={x.yol} className="cd-diger-kart">
-                  <span className="cd-diger-ikon"><img src={x.ikon} alt="" loading="lazy" /></span>
+                  <span className="cd-diger-ikon"><CozumIkon ad={x.yol.replaceAll('/', '')} /></span>
                   <span><small>{x.no}</small><b>{x.ad}</b></span>
                   <ArrowRight className="cd-diger-ok" />
                 </Link>

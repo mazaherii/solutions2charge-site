@@ -1,9 +1,10 @@
 // Üst menü: yapışkan, açık zemin; Çözümler ve Ürünler için açılır panel, mobilde tam ekran menü.
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { ArrowRight, ChevronDown, Globe, Menu, Phone, X } from 'lucide-react'
 import { iletisim, ingilizce } from '../../../src/data/site'
 import { cozumler, urunKartlari } from '../veri'
+import CozumIkon from './CozumIkon'
 import './Ust.css'
 
 const LOGO = '/upl/2023/05/logo-white.svg'
@@ -34,8 +35,15 @@ export default function Ust() {
   const { pathname } = useLocation()
   const [acik, setAcik] = useState(false)
   const [kaydi, setKaydi] = useState(false)
+  // Bir bağlantıya tıklanınca açılır panel, imleç menüden çıkana kadar kapalı kalır.
+  const [kapat, setKapat] = useState(false)
+  const navRef = useRef(null)
 
-  useEffect(() => { setAcik(false) }, [pathname])
+  useEffect(() => {
+    setAcik(false)
+    if (navRef.current?.matches(':hover')) setKapat(true)
+    if (document.activeElement instanceof HTMLElement) document.activeElement.blur()
+  }, [pathname])
   useEffect(() => {
     const k = () => setKaydi(window.scrollY > 8)
     k()
@@ -45,16 +53,16 @@ export default function Ust() {
   useEffect(() => { document.body.style.overflow = acik ? 'hidden' : '' }, [acik])
 
   return (
-    <header className={`ust ${kaydi ? 'kaydi' : ''} ${acik ? 'menu-acik' : ''}`}>
+    <header className={`ust ${kaydi ? 'kaydi' : ''} ${acik ? 'menu-acik' : ''} ${kapat ? 'kapat' : ''}`}>
       <div className="kap ust-ic">
         <Link to="/" className="ust-logo" aria-label="Solutions to Charge anasayfa"><img src={LOGO} alt="Solutions to Charge" width="168" height="44" /></Link>
 
-        <nav className="ust-menu" aria-label="Ana menü">
+        <nav ref={navRef} className="ust-menu" aria-label="Ana menü" onMouseLeave={() => setKapat(false)}>
           <Acilir ad="Çözümlerimiz" yol="/cozumlerimiz/" genis>
             <div className="up-izgara">
               {cozumler.map((c) => (
                 <Link key={c.yol} to={c.yol} className="up-cozum">
-                  <span className="up-ikon"><img src={c.ikon} alt="" loading="lazy" /></span>
+                  <span className="up-ikon"><CozumIkon ad={c.yol.replaceAll('/', '')} /></span>
                   <span><b>{c.ad}</b><small>{c.kisa}</small></span>
                 </Link>
               ))}

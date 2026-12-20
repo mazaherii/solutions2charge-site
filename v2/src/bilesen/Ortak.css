@@ -1,6 +1,6 @@
 /* Ortak parçaların biçimi */
-.sayfa-ust { padding: 88px 0 0; }
-.su-kutu { position: relative; border-radius: var(--r-buyuk); overflow: hidden; background: var(--lacivert); min-height: clamp(360px, 38vw, 520px); display: flex; flex-direction: column; justify-content: space-between; padding: clamp(24px, 3vw, 44px); color: #fff; }
+.sayfa-ust { padding: 84px 0 0; }
+.su-kutu { position: relative; border-radius: var(--r-buyuk); overflow: hidden; background: var(--lacivert); min-height: clamp(280px, 26vw, 380px); display: flex; flex-direction: column; justify-content: space-between; padding: clamp(24px, 3vw, 44px); color: #fff; }
 .su-foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: su-yakin 12s var(--gecis) both; }
 @keyframes su-yakin { from { transform: scale(1.05); } to { transform: none; } }
 .su-ortu { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(1, 7, 48, 0.88) 0%, rgba(1, 7, 48, 0.35) 55%, rgba(1, 7, 48, 0.2) 100%); }
@@ -10,19 +10,19 @@
 .su-ayrac { margin: 0 8px; opacity: 0.6; }
 .su-iz [aria-current] { color: #fff; font-weight: 600; }
 .su-alt { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 40px; align-items: end; }
-.su-baslik { color: #fff; font-size: clamp(36px, 4.6vw, 72px); letter-spacing: -0.03em; max-width: 16ch; }
+.su-baslik { color: #fff; font-size: clamp(30px, 3.2vw, 50px); letter-spacing: -0.02em; max-width: 18ch; }
 .su-aciklama { font-size: clamp(16px, 1.25vw, 19px); color: rgba(255, 255, 255, 0.85); max-width: 520px; justify-self: end; }
 
 .bant-bolum { padding: var(--bolum) 0; }
 .bant { display: grid; grid-template-columns: 1.7fr 1fr; background: var(--zemin-2); border-radius: var(--r-buyuk); overflow: hidden; }
-.bant-sol { padding: clamp(32px, 4.5vw, 72px); display: grid; gap: clamp(32px, 4vw, 56px); align-content: space-between; }
-.bant-baslik { font-size: clamp(32px, 3.6vw, 56px); max-width: 16ch; }
+.bant-sol { padding: clamp(28px, 3.5vw, 56px); display: grid; gap: clamp(32px, 4vw, 56px); align-content: space-between; }
+.bant-baslik { font-size: clamp(28px, 2.8vw, 44px); max-width: 16ch; font-weight: 500; }
 .bant-cizgi { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; font-weight: 600; color: var(--lacivert); font-size: 17px; }
 .bant-adim { display: inline-flex; align-items: center; gap: 10px; }
 .bant-adim i { width: 14px; height: 14px; border-radius: 50%; background: var(--yesil); box-shadow: 0 0 0 5px rgba(69, 160, 65, 0.18); }
 .bant-ok { width: 56px; height: 2px; background: var(--mavi); position: relative; }
 .bant-ok::after { content: ''; position: absolute; right: -1px; top: -4px; border: 5px solid transparent; border-left-color: var(--mavi); border-right: 0; }
-.bant-sag { padding: clamp(32px, 4vw, 56px); border-left: 2px dashed #c9d3de; display: grid; gap: 22px; align-content: center; background: var(--zemin-2); }
+.bant-sag { padding: clamp(28px, 3vw, 44px); border-left: 2px dashed #c9d3de; display: grid; gap: 22px; align-content: center; background: var(--zemin-2); }
 .bant-ikon { width: 52px; height: 52px; border-radius: 14px; background: #fff; display: grid; place-items: center; color: var(--mavi); box-shadow: var(--golge); }
 .bant-ikon svg { width: 24px; height: 24px; }
 .bant-sag p { font-size: 18px; color: var(--lacivert); font-weight: 500; max-width: 360px; }
@@ -38,4 +38,4 @@
   .su-alt { grid-template-columns: 1fr; gap: 16px; }
   .su-aciklama { justify-self: start; }
 }
-@media (max-width: 560px) { .sayfa-ust { padding-top: 84px; } .su-kutu { min-height: 400px; } .bant-ok { width: 28px; } }
+@media (max-width: 560px) { .su-kutu { min-height: 320px; } .bant-ok { width: 28px; } }

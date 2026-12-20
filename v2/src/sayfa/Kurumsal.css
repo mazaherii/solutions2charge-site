@@ -1,16 +1,13 @@
 /* Biz Kimiz, Referanslar, Kariyer, İletişim ve 404 */
 .hk-hikaye { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 6vw, 96px); align-items: start; }
 .hk-hikaye-metin { display: grid; gap: 20px; font-size: 18px; color: var(--soluk); }
-.hk-sayilar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin-top: clamp(56px, 7vw, 96px); }
+.hk-sayilar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin-top: clamp(40px, 4.5vw, 64px); }
 .hk-sayi { border-top: 2px solid var(--lacivert); padding-top: 24px; }
-.hk-sayi b { display: block; font-family: var(--baslik-font); font-size: clamp(44px, 5vw, 72px); font-weight: 700; color: var(--lacivert); letter-spacing: -0.04em; line-height: 1; }
-.hk-sayi span { display: block; margin-top: 12px; color: var(--soluk); }
+.hk-sayi b { display: block; font-family: var(--baslik-font); font-size: clamp(36px, 3.6vw, 56px); font-weight: 600; color: var(--lacivert); letter-spacing: -0.04em; line-height: 1; }
+.hk-sayi > span { display: block; margin-top: 12px; color: var(--soluk); }
 .hk-degerler { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
 .hk-deger { padding: 32px; border-radius: var(--r-buyuk); background: var(--zemin-2); }
-.hk-deger:nth-child(odd) { background: var(--lacivert); }
-.hk-deger:nth-child(odd) h3 { color: #fff; }
-.hk-deger:nth-child(odd) p { color: rgba(255,255,255,0.75); }
-.hk-deger-ikon { width: 52px; height: 52px; border-radius: 16px; background: #fff; display: grid; place-items: center; color: var(--mavi); margin-bottom: 40px; box-shadow: var(--golge); }
+.hk-deger-ikon { width: 52px; height: 52px; border-radius: 12px; background: #fff; display: grid; place-items: center; color: var(--mavi); margin-bottom: 28px; }
 .hk-deger-ikon svg { width: 24px; height: 24px; }
 .hk-deger h3 { font-size: 22px; margin-bottom: 8px; }
 .hk-deger p { color: var(--soluk); font-size: 16px; }
@@ -64,7 +61,7 @@ a.il-kart:hover { transform: translateY(-4px); box-shadow: var(--golge-buyuk); }
 .form input:focus, .form textarea:focus { outline: 0; border-color: var(--mavi); background: #fff; box-shadow: 0 0 0 4px rgba(0, 101, 161, 0.12); }
 .form textarea { resize: vertical; }
 
-.bulunamadi { padding: 220px 0 160px; }
+.bulunamadi { padding: 180px 0 120px; }
 .bulunamadi h1 { font-size: clamp(40px, 6vw, 80px); max-width: 14ch; }
 .bulunamadi p { color: var(--soluk); margin: 20px 0 36px; font-size: 19px; }
 
