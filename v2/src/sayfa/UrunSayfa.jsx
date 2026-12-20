@@ -131,7 +131,7 @@ function Ideal({ b }) {
     return () => clearInterval(t)
   }, [b.resimler.length])
   return (
-    <section className="bolum beyaz us-ideal">
+    <section className="bolum gri us-ideal">
       <div className="kap us-ideal-ic">
         <Belir>
           <div className="ust-etiket">Kullanım alanları</div>
@@ -248,7 +248,7 @@ function Ozellik({ b }) {
 function Diger({ b }) {
   const liste = b.urunler.map((u) => urunKartlari.find((k) => k.yol === u.yol)).filter(Boolean)
   return (
-    <section className="bolum beyaz">
+    <section className="bolum gri">
       <div className="kap">
         <BolumBaslik etiket="Ürünler" baslik={b.baslik || 'Diğer ürünlerimiz'} orta />
         <div className="urun-izgara us-diger">{liste.map((u, i) => <UrunKarti key={u.yol} u={u} i={i} />)}</div>

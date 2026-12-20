@@ -1,6 +1,6 @@
 // Referanslarımız: iş ortağı logoları ve saha fotoğrafı.
 import { Belir, IletisimBandi, SayfaUst } from '../bilesen/Ortak'
-import { gorsel, markalar } from '../veri'
+import { foto, markalar } from '../veri'
 import './Kurumsal.css'
 
 export default function Referanslar() {
@@ -8,7 +8,7 @@ export default function Referanslar() {
     <>
       <SayfaUst iz={[{ ad: 'Referanslarımız' }]} baslik="Türkiye’nin lider kurumlarının güvenilir çözüm ortağı"
         aciklama="S2C, bu alandaki faaliyetlerini birçok farklı değerli firma ile işbirliği ve hizmet sağlayıcı olarak yürütmekte ve pazardaki yerini her geçen gün arttırmaktadır."
-        foto={gorsel('hub')} />
+        foto={foto.dijital} />
       <section className="bolum sik">
         <div className="kap">
           <div className="rf-izgara">

@@ -2,7 +2,7 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight, BatteryCharging, Leaf, ShieldCheck, Workflow } from 'lucide-react'
 import { Belir, BolumBaslik, IletisimBandi, Sayac, SayfaUst } from '../bilesen/Ortak'
-import { gorsel, markalar, sayilar } from '../veri'
+import { foto, markalar, sayilar } from '../veri'
 import './Kurumsal.css'
 
 const degerler = [
@@ -15,7 +15,7 @@ const degerler = [
 export default function Hakkimizda() {
   return (
     <>
-      <SayfaUst iz={[{ ad: 'Biz Kimiz?' }]} baslik="Elektrikli araç şarjında geleceği inşa ediyoruz" foto={gorsel('ofis')} />
+      <SayfaUst iz={[{ ad: 'Biz Kimiz?' }]} baslik="Elektrikli araç şarjında geleceği inşa ediyoruz" foto={foto.istasyonlar} />
 
       <section className="bolum sik">
         <div className="kap hk-hikaye">
@@ -41,7 +41,7 @@ export default function Hakkimizda() {
         </div>
       </section>
 
-      <section className="bolum beyaz">
+      <section className="bolum gri">
         <div className="kap">
           <BolumBaslik etiket="Neye inanıyoruz?" baslik="Akıllı, güvenilir ve emisyonsuz mobilite" orta />
           <div className="hk-degerler">
@@ -58,7 +58,7 @@ export default function Hakkimizda() {
 
       <section className="bolum">
         <div className="kap hk-ikili">
-          <Belir className="foto hk-ikili-foto"><img src={gorsel('hero-carport')} alt="Güneş enerjili şarj otoparkı" loading="lazy" /></Belir>
+          <Belir className="foto hk-ikili-foto"><img src={foto.ag} alt="Elektrikli araç ağı" loading="lazy" /></Belir>
           <Belir className="hk-ikili-metin" gecikme={100}>
             <div className="ust-etiket">Bugün, yarın ve her zaman</div>
             <h2 className="b-baslik orta">İşbirliklerimiz</h2>

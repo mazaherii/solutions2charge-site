@@ -11,7 +11,7 @@ export default function Alt() {
       <div className="kap">
         <div className="alt-ust">
           <div className="alt-marka">
-            <img src="/upl/2023/05/logo-white.svg" alt="Solutions to Charge" width="190" height="50" />
+            <img src="/upl/2022/10/logo-colored.svg" alt="Solutions to Charge" width="190" height="50" />
             <p>Türkiye’nin elektrikli araç şarj istasyonları kurulumunda lider markası. 2018’den bu yana uçtan uca entegre çözümler.</p>
           </div>
           <div className="alt-sut">

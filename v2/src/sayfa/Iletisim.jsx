@@ -4,6 +4,7 @@ import { ArrowUpRight, Mail, MapPin, Phone, Printer, Send } from 'lucide-react'
 import { iletisim } from '../../../src/data/site'
 import { formGonder } from '../../../src/lib/formGonder'
 import { Belir, SayfaUst } from '../bilesen/Ortak'
+import { foto } from '../veri'
 import './Kurumsal.css'
 
 const YOL_TARIFI = 'https://maps.google.com/maps/dir//My+World+Gayrimenkul+Canan+Residence+%C5%9Eerifali+Hendem+Cd+No:54+34775+%C3%9Cmraniye%2F%C4%B0stanbul/@40.9981544,29.1439689,15z/data=!4m5!4m4!1m0!1m2!1m1!1s0x14cacf4c3ca44041:0x4adda165cec0784e'
@@ -35,7 +36,7 @@ export default function Iletisim() {
 
   return (
     <>
-      <SayfaUst iz={[{ ad: 'İletişim' }]} baslik="Bize ulaşmanın yolları" aciklama="Size uygun seçenek ile bize kolayca ulaşın." />
+      <SayfaUst iz={[{ ad: 'İletişim' }]} baslik="Bize ulaşmanın yolları" aciklama="Size uygun seçenek ile bize kolayca ulaşın." foto={foto.iletisim} />
       <section className="bolum sik il-ust">
         <div className="kap il-kartlar">
           {kartlar.map((k, i) => {

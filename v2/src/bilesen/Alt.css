@@ -1,15 +1,15 @@
-/* Altbilgi */
-.alt { background: var(--lacivert); color: rgba(255, 255, 255, 0.68); padding: clamp(64px, 8vw, 104px) 0 32px; font-size: 15px; }
-.alt-ust { display: grid; grid-template-columns: 1.4fr 1fr 1.2fr 0.8fr 1.3fr; gap: 40px; }
-.alt-marka img { height: 46px; width: auto; }
-.alt-marka p { margin-top: 24px; max-width: 320px; line-height: 1.7; }
-.alt-sut { display: flex; flex-direction: column; gap: 12px; }
-.alt-sut h3 { color: #fff; font-size: 15px; letter-spacing: 0; margin-bottom: 8px; }
-.alt-sut a { transition: color 0.2s; }
-.alt-sut a:hover { color: #fff; }
-.alt-sut a span { display: block; font-size: 13px; opacity: 0.6; }
+/* Altbilgi: eski sitedeki gibi beyaz zemin, renkli logo. */
+.alt { background: #fff; border-top: 1px solid var(--cizgi); color: var(--soluk); padding: clamp(56px, 6vw, 88px) 0 28px; font-size: 15px; }
+.alt-ust { display: grid; grid-template-columns: 1.4fr 1fr 1.3fr 0.8fr 1.3fr; gap: 40px; }
+.alt-marka img { height: 48px; width: auto; }
+.alt-marka p { margin-top: 22px; max-width: 320px; line-height: 1.65; }
+.alt-sut { display: flex; flex-direction: column; gap: 11px; }
+.alt-sut h3 { color: var(--lacivert); font-size: 16px; letter-spacing: 0; margin-bottom: 8px; }
+.alt-sut a { color: var(--soluk); transition: color 0.2s; }
+.alt-sut a:hover { color: var(--mavi); }
+.alt-sut a span { display: block; font-size: 13px; opacity: 0.75; }
 .alt-iletisim a, .alt-iletisim > span { display: flex; gap: 10px; align-items: flex-start; }
-.alt-iletisim svg { width: 16px; height: 16px; flex: none; margin-top: 4px; color: #7fb3d8; }
-.alt-telif { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 72px; padding-top: 28px; border-top: 1px solid rgba(255, 255, 255, 0.1); font-size: 13px; color: rgba(255, 255, 255, 0.5); }
+.alt-iletisim svg { width: 16px; height: 16px; flex: none; margin-top: 4px; color: var(--mavi); }
+.alt-telif { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--cizgi); font-size: 14px; }
 @media (max-width: 1100px) { .alt-ust { grid-template-columns: 1fr 1fr 1fr; } .alt-marka { grid-column: 1 / -1; } }
 @media (max-width: 640px) { .alt-ust { grid-template-columns: 1fr 1fr; } .alt-iletisim { grid-column: 1 / -1; } }

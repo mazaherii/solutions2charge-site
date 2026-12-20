@@ -15,18 +15,19 @@
 
 .cd-ic { display: grid; grid-template-columns: 400px 1fr; gap: clamp(40px, 6vw, 96px); align-items: start; }
 .cd-yan { position: sticky; top: 112px; }
-.cd-kutu { background: #fff; border-radius: var(--r-buyuk); padding: 36px; box-shadow: var(--golge); display: grid; gap: 24px; }
+.cd-kutu { background: var(--zemin-2); border-radius: var(--r-buyuk); padding: 36px; display: grid; gap: 24px; }
 .cd-kutu h2 { font-size: 22px; }
 .cd-kutu .dugme { justify-content: center; }
-.cd-metin { display: grid; gap: 22px; font-size: 18px; color: #39414f; max-width: 760px; }
+.cd-metin { display: grid; gap: 22px; font-size: 18px; color: var(--soluk); max-width: 860px; }
 .cd-metin p.giris { font-family: var(--baslik-font); font-size: clamp(22px, 2vw, 28px); line-height: 1.45; color: var(--lacivert); font-weight: 500; letter-spacing: -0.015em; }
 .cd-ek { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 6vw, 96px); align-items: center; }
 .cd-ek-foto { aspect-ratio: 4 / 3; }
 .cd-genis-foto { aspect-ratio: 21 / 9; }
 .cd-diger { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
-.cd-diger-kart { display: flex; flex-direction: column; background: #fff; border-radius: var(--r); overflow: hidden; box-shadow: var(--golge); position: relative; height: 100%; transition: transform 0.4s var(--gecis), box-shadow 0.4s var(--gecis); }
+.cd-diger-kart { display: flex; flex-direction: column; background: #fff; border-radius: var(--r); overflow: hidden; border: 1px solid var(--cizgi); position: relative; height: 100%; transition: transform 0.4s var(--gecis), box-shadow 0.4s var(--gecis); }
 .cd-diger-kart:hover { transform: translateY(-4px); box-shadow: var(--golge-buyuk); }
-.cd-diger-kart img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
+.cd-diger-ikon { margin: 20px 20px 0; width: 64px; height: 64px; border-radius: 16px; background: var(--mavi-acik); display: grid; place-items: center; }
+.cd-diger-ikon img { width: 46px; height: 46px; }
 .cd-diger-kart > span { padding: 18px 20px 22px; display: grid; gap: 4px; }
 .cd-diger-kart small { color: var(--mavi); font-weight: 600; font-size: 12px; }
 .cd-diger-kart b { font-family: var(--baslik-font); color: var(--lacivert); font-size: 17px; line-height: 1.25; padding-right: 22px; }

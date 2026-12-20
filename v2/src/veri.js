@@ -1,15 +1,29 @@
 // v2'ye özgü veri: yeni görseller, çözüm ve ürün özetleri. Asıl içerik ../../src/data altında, kök sürümle ortak.
 import { cozumler as kokCozumler } from '../../src/data/site'
 
-export const gorsel = (ad) => `${import.meta.env.BASE_URL}img/${ad}.webp`
+// Görseller: eski sitenin kendi fotoğrafları (/upl, yayında /s2c/upl).
+export const foto = {
+  manset1: '/upl/2023/05/slider-new-1.jpeg',
+  manset2: '/upl/2023/05/slider-new-2.jpeg',
+  sehir: '/upl/2023/05/HE-2000x750-1.jpg',
+  dijital: '/upl/2023/05/HE2-2000x750-1.jpg',
+  istasyonlar: '/upl/2023/05/HE3-2000x750-1.jpg',
+  iletisim: '/upl/2023/07/S2C-Iletisim-2000x750-1.jpg',
+  arac: '/upl/2023/05/G1-540x460-1.jpg',
+  sarj: '/upl/2023/05/G2-540x460-1.jpg',
+  veri: '/upl/2023/05/G3-540x460-1.jpg',
+  ag: '/upl/2023/05/G4-540x460-1.jpg',
+  kurulum: '/upl/2022/10/ins-colored-1.jpg',
+  bakim: '/upl/2022/10/ins-colored-2.jpg',
+}
 
 const ozet = {
-  '/donanim/': { gorsel: 'cozum-donanim', kisa: 'Dünyanın lider markalarından, tüm pazarlar için sertifikalı AC/DC şarj istasyonları.' },
-  '/proje-yonetimi/': { gorsel: 'cozum-proje', kisa: 'Saha keşfinden fizibiliteye, teknik planlamadan markalandırmaya kadar her adım planlı.' },
-  '/kurulum/': { gorsel: 'cozum-kurulum', kisa: 'Yerleşim tasarımı, altyapı, kablolama ve cihaz kurulumu tek ekipten.' },
-  '/yonetim-platformu/': { gorsel: 'cozum-platform', kisa: 'Akıllı enerji yönetimi ve açık API ile esnek SaaS yönetim platformu.' },
-  '/mobil-uygulama/': { gorsel: 'cozum-mobil', kisa: 'Ödeme, faturalandırma, erişim ve dolaşım; kurumunuza göre kurgulanan uygulama.' },
-  '/bakim-ve-onarim/': { gorsel: 'cozum-bakim', kisa: 'Önleyici bakım, servis, teknik destek ve orijinal yedek parça tedariki.' },
+  '/donanim/': { banner: foto.manset1, kisa: 'Dünyanın lider markalarından, tüm pazarlar için sertifikalı AC/DC şarj istasyonları.' },
+  '/proje-yonetimi/': { banner: foto.istasyonlar, kisa: 'Saha keşfinden fizibiliteye, teknik planlamadan markalandırmaya kadar her adım planlı.' },
+  '/kurulum/': { banner: foto.sehir, gorsel: foto.kurulum, kisa: 'Yerleşim tasarımı, altyapı, kablolama ve cihaz kurulumu tek ekipten.' },
+  '/yonetim-platformu/': { banner: foto.dijital, kisa: 'Akıllı enerji yönetimi ve açık API ile esnek SaaS yönetim platformu.' },
+  '/mobil-uygulama/': { banner: foto.iletisim, kisa: 'Ödeme, faturalandırma, erişim ve dolaşım; kurumunuza göre kurgulanan uygulama.' },
+  '/bakim-ve-onarim/': { banner: foto.manset2, gorsel: foto.bakim, kisa: 'Önleyici bakım, servis, teknik destek ve orijinal yedek parça tedariki.' },
 }
 
 export const cozumler = kokCozumler.map((c, i) => ({ ...c, no: String(i + 1).padStart(2, '0'), ...ozet[c.yol] }))

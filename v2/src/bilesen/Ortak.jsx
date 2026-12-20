@@ -1,9 +1,8 @@
 // Ortak parçalar: kaydırınca beliriş, sayaç, sayfa başlığı, bölüm başlığı, iletişim bandı, otomatik video.
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowRight, Phone } from 'lucide-react'
+import { ArrowRight, MapPin, Phone } from 'lucide-react'
 import { iletisim } from '../../../src/data/site'
-import { gorsel } from '../veri'
 import './Ortak.css'
 
 export function useGorundu(esik = 0.15) {
@@ -59,47 +58,53 @@ export function BolumBaslik({ etiket, baslik, aciklama, acik, sag, orta, classNa
   )
 }
 
-// İç sayfa başlığı: solda yol izi, başlık ve açıklama; sağda/altta geniş fotoğraf.
+// İç sayfa başlığı: yuvarlak köşeli koyu fotoğraf şeridi; solda altta başlık, sağda kısa açıklama.
 export function SayfaUst({ iz, baslik, aciklama, foto, children }) {
   return (
     <section className="sayfa-ust">
       <div className="kap">
-        <div className="su-metin">
+        <div className="su-kutu">
+          {foto && <img className="su-foto" src={foto} alt="" fetchPriority="high" />}
+          <div className="su-ortu" />
           <nav className="su-iz" aria-label="Konum">
             <Link to="/">Anasayfa</Link>
             {iz.map((x) => x.yol
               ? <span key={x.ad}><span className="su-ayrac">/</span><Link to={x.yol}>{x.ad}</Link></span>
               : <span key={x.ad}><span className="su-ayrac">/</span><span aria-current="page">{x.ad}</span></span>)}
           </nav>
-          <h1 className="su-baslik">{baslik}</h1>
-          {aciklama && <p className="su-aciklama">{aciklama}</p>}
-          {children}
-        </div>
-        {foto && (
-          <div className="foto su-foto">
-            <img src={foto} alt="" fetchPriority="high" />
+          <div className="su-alt">
+            <h1 className="su-baslik">{baslik}</h1>
+            {aciklama && <p className="su-aciklama">{aciklama}</p>}
           </div>
-        )}
+        </div>
+        {children}
       </div>
     </section>
   )
 }
 
-// Sayfa sonlarındaki lacivert iletişim bandı.
+// Sayfa sonlarındaki teklif bloğu: solda başlık ve süreç çizgisi, sağda iletişim.
 export function IletisimBandi({ baslik = 'Anahtar teslim çözüm ortağınız', metin = 'Yeni nesil enerji çözümlerimiz için şimdi bizimle iletişime geçin.' }) {
   return (
     <section className="bant-bolum">
       <div className="kap">
         <Belir className="bant">
-          <img className="bant-foto" src={gorsel('kablo')} alt="" loading="lazy" />
-          <div className="bant-ortu" />
-          <div className="bant-ic">
-            <div className="ust-etiket acik">Teklif ve keşif</div>
+          <div className="bant-sol">
             <h2 className="bant-baslik">{baslik}</h2>
-            <p className="bant-metin">{metin}</p>
+            <div className="bant-cizgi">
+              <span className="bant-adim"><i />Keşif</span>
+              <span className="bant-ok" />
+              <span className="bant-adim"><i />Kurulum</span>
+              <span className="bant-ok" />
+              <span className="bant-adim"><i />Bakım</span>
+            </div>
+          </div>
+          <div className="bant-sag">
+            <span className="bant-ikon"><MapPin /></span>
+            <p>{metin}</p>
             <div className="bant-dugmeler">
-              <Link to="/iletisim/" className="dugme beyaz">Teklif alın <ArrowRight /></Link>
-              <a href={iletisim.telefonHref} className="dugme seffaf"><Phone /> {iletisim.telefon}</a>
+              <Link to="/iletisim/" className="dugme ana">Teklif alın <ArrowRight /></Link>
+              <a href={iletisim.telefonHref} className="dugme cizgili"><Phone /> {iletisim.telefon}</a>
             </div>
           </div>
         </Belir>

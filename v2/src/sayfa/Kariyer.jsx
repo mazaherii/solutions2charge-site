@@ -2,7 +2,7 @@
 import { useRef, useState } from 'react'
 import { Check, FileText, Upload } from 'lucide-react'
 import { Belir, SayfaUst } from '../bilesen/Ortak'
-import { gorsel } from '../veri'
+import { foto } from '../veri'
 import './Kurumsal.css'
 
 const EN_FAZLA = 5 * 1024 * 1024
@@ -43,7 +43,7 @@ export default function Kariyer() {
   return (
     <>
       <SayfaUst iz={[{ ad: 'Kariyer' }]} baslik="Şarj çözümleriyle profesyonel yaşamınızı dönüştürün"
-        aciklama="Sizinle tanışmaktan büyük heyecan duyuyoruz!" foto={gorsel('ekip')} />
+        aciklama="Sizinle tanışmaktan büyük heyecan duyuyoruz!" foto={foto.manset2} />
       <section className="bolum sik">
         <div className="kap kr-ic">
           <Belir>

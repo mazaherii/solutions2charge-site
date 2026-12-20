@@ -1,18 +1,31 @@
 // Üst menü: yapışkan, açık zemin; Çözümler ve Ürünler için açılır panel, mobilde tam ekran menü.
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
-import { ArrowRight, ChevronDown, Menu, Phone, X } from 'lucide-react'
-import { iletisim } from '../../../src/data/site'
-import { cozumler, urunKartlari, gorsel } from '../veri'
+import { ArrowRight, ChevronDown, Globe, Menu, Phone, X } from 'lucide-react'
+import { iletisim, ingilizce } from '../../../src/data/site'
+import { cozumler, urunKartlari } from '../veri'
 import './Ust.css'
 
-const LOGO = '/upl/2022/10/logo-colored.svg'
+const LOGO = '/upl/2023/05/logo-white.svg'
 
 function Acilir({ ad, yol, children, genis }) {
   return (
     <div className="ust-acilir">
       <NavLink to={yol} className="ust-link">{ad} <ChevronDown className="ust-ok" /></NavLink>
       <div className={`ust-panel ${genis ? 'genis' : ''}`}>{children}</div>
+    </div>
+  )
+}
+
+// Dil seçimi: site Türkçe; English canlı sitenin İngilizce sürümüne gider.
+function Dil({ mobil }) {
+  return (
+    <div className={`ust-dil ${mobil ? 'mobil' : ''}`}>
+      <button type="button" className="ust-dil-dugme" aria-haspopup="true"><Globe /> Türkçe <ChevronDown className="ust-ok" /></button>
+      <div className="ust-dil-panel">
+        <span className="secili">Türkçe</span>
+        <a href={ingilizce} target="_blank" rel="noopener noreferrer">English</a>
+      </div>
     </div>
   )
 }
@@ -41,7 +54,7 @@ export default function Ust() {
             <div className="up-izgara">
               {cozumler.map((c) => (
                 <Link key={c.yol} to={c.yol} className="up-cozum">
-                  <img src={gorsel(c.gorsel)} alt="" loading="lazy" />
+                  <span className="up-ikon"><img src={c.ikon} alt="" loading="lazy" /></span>
                   <span><b>{c.ad}</b><small>{c.kisa}</small></span>
                 </Link>
               ))}
@@ -63,8 +76,9 @@ export default function Ust() {
         </nav>
 
         <div className="ust-sag">
+          <Dil />
           <a href={iletisim.telefonHref} className="ust-tel"><Phone /> {iletisim.telefon}</a>
-          <Link to="/iletisim/" className="dugme ana kucuk ust-teklif">Teklif alın</Link>
+          <Link to="/iletisim/" className="dugme beyaz kucuk ust-teklif">Teklif alın</Link>
           <button type="button" className="ust-burger" aria-label={acik ? 'Menüyü kapat' : 'Menüyü aç'} aria-expanded={acik} onClick={() => setAcik((a) => !a)}>
             {acik ? <X /> : <Menu />}
           </button>
@@ -88,6 +102,7 @@ export default function Ust() {
             <Link to="/kariyer/">Kariyer</Link>
             <Link to="/iletisim/">İletişim</Link>
           </div>
+          <div className="mm-dil"><Globe /> <b>Türkçe</b><a href={ingilizce} target="_blank" rel="noopener noreferrer">English</a></div>
           <div className="mm-alt">
             <Link to="/iletisim/" className="dugme ana">Teklif alın <ArrowRight /></Link>
             <a href={iletisim.telefonHref} className="dugme cizgili"><Phone /> {iletisim.telefon}</a>

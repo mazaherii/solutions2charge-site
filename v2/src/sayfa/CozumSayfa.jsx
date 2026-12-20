@@ -3,7 +3,7 @@ import { Link, useLocation } from 'react-router-dom'
 import { ArrowRight, Check } from 'lucide-react'
 import { cozumMetin } from '../../../src/data/cozumMetin'
 import { Belir, BolumBaslik, IletisimBandi, SayfaUst } from '../bilesen/Ortak'
-import { cozumler, gorsel, urunKartlari } from '../veri'
+import { cozumler, urunKartlari } from '../veri'
 import { UrunKarti } from './Anasayfa'
 import './Cozum.css'
 
@@ -20,7 +20,7 @@ export default function CozumSayfa() {
 
   return (
     <>
-      <SayfaUst iz={[{ ad: 'Çözümlerimiz', yol: '/cozumlerimiz/' }, { ad: c.ad }]} baslik={c.ad} aciklama={c.kisa} foto={gorsel(c.gorsel)} />
+      <SayfaUst iz={[{ ad: 'Çözümlerimiz', yol: '/cozumlerimiz/' }, { ad: c.ad }]} baslik={c.ad} aciklama={c.kisa} foto={c.banner} />
 
       <section className="bolum sik">
         <div className="kap cd-ic">
@@ -38,7 +38,7 @@ export default function CozumSayfa() {
       </section>
 
       {anahtar === 'donanim' && (
-        <section className="bolum beyaz">
+        <section className="bolum gri">
           <div className="kap">
             <BolumBaslik etiket="Ürün portföyü" baslik="XCharge şarj istasyonları" orta />
             <div className="urun-izgara">{urunKartlari.map((u, i) => <UrunKarti key={u.yol} u={u} i={i} />)}</div>
@@ -47,7 +47,7 @@ export default function CozumSayfa() {
       )}
 
       {kurulumKart && (
-        <section className="bolum beyaz">
+        <section className="bolum gri">
           <div className="kap cd-ek">
             <Belir className="foto cd-ek-foto"><img src={ekGorsel.kurulum} alt="Şarj istasyonu kurulumu" loading="lazy" /></Belir>
             <Belir className="cd-ek-metin" gecikme={100}>
@@ -60,7 +60,7 @@ export default function CozumSayfa() {
       )}
 
       {anahtar === 'bakim-ve-onarim' && (
-        <section className="bolum beyaz">
+        <section className="bolum gri">
           <div className="kap"><Belir className="foto cd-genis-foto"><img src={ekGorsel['bakim-ve-onarim']} alt="Bakım ve onarım" loading="lazy" /></Belir></div>
         </section>
       )}
@@ -73,7 +73,7 @@ export default function CozumSayfa() {
             {digerleri.map((x, i) => (
               <Belir key={x.yol} gecikme={i * 60}>
                 <Link to={x.yol} className="cd-diger-kart">
-                  <img src={gorsel(x.gorsel)} alt="" loading="lazy" />
+                  <span className="cd-diger-ikon"><img src={x.ikon} alt="" loading="lazy" /></span>
                   <span><small>{x.no}</small><b>{x.ad}</b></span>
                   <ArrowRight className="cd-diger-ok" />
                 </Link>
