@@ -1,0 +1,80 @@
+/* Biz Kimiz, Referanslar, Kariyer, İletişim ve 404 */
+.hk-hikaye { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 6vw, 96px); align-items: start; }
+.hk-hikaye-metin { display: grid; gap: 20px; font-size: 18px; color: #39414f; }
+.hk-sayilar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: clamp(56px, 7vw, 96px); }
+.hk-sayi { border-top: 2px solid var(--lacivert); padding-top: 24px; }
+.hk-sayi b { display: block; font-family: var(--baslik-font); font-size: clamp(44px, 5vw, 72px); font-weight: 700; color: var(--lacivert); letter-spacing: -0.04em; line-height: 1; }
+.hk-sayi span { display: block; margin-top: 12px; color: var(--soluk); }
+.hk-degerler { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.hk-deger { padding: 32px; border-radius: var(--r-buyuk); background: var(--zemin); }
+.hk-deger-ikon { width: 52px; height: 52px; border-radius: 16px; background: #fff; display: grid; place-items: center; color: var(--mavi); margin-bottom: 40px; box-shadow: var(--golge); }
+.hk-deger-ikon svg { width: 24px; height: 24px; }
+.hk-deger h3 { font-size: 22px; margin-bottom: 8px; }
+.hk-deger p { color: var(--soluk); font-size: 16px; }
+.hk-ikili { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(40px, 6vw, 96px); align-items: center; }
+.hk-ikili-foto { aspect-ratio: 4 / 3; }
+.hk-ikili-metin { display: grid; gap: 4px; justify-items: start; }
+.hk-mini-logolar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 32px 0; width: 100%; }
+.hk-mini-logolar img { background: #fff; border-radius: 12px; padding: 12px 16px; height: 64px; width: 100%; object-fit: contain; mix-blend-mode: multiply; }
+
+.rf-izgara { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+.rf-logo { background: #fff; border-radius: var(--r); aspect-ratio: 5 / 3; display: grid; place-items: center; padding: 24px 28px; box-shadow: var(--golge); }
+.rf-logo img { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; }
+
+.kr-ic { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 6vw, 96px); align-items: start; }
+.kr-liste { margin-top: 32px; }
+.kr-form { background: #fff; border-radius: var(--r-buyuk); padding: clamp(28px, 4vw, 44px); box-shadow: var(--golge); display: grid; gap: 20px; }
+.kr-form h3 { font-size: 22px; }
+.kr-alan { display: grid; justify-items: center; gap: 8px; text-align: center; padding: 44px 24px; border: 1.5px dashed #c8ccd4; border-radius: var(--r); background: var(--zemin); cursor: pointer; transition: border-color 0.2s, background 0.2s; }
+.kr-alan:hover, .kr-alan.surukle { border-color: var(--mavi); background: var(--mavi-acik); }
+.kr-alan.dolu { border-style: solid; border-color: var(--yesil); background: var(--yesil-acik); }
+.kr-alan svg { width: 32px; height: 32px; color: var(--mavi); margin-bottom: 6px; }
+.kr-alan b { color: var(--lacivert); font-weight: 600; word-break: break-all; }
+.kr-alan small { color: var(--soluk); font-size: 14px; }
+.kr-form .dugme, .form .dugme { justify-content: center; }
+
+.form-durum { font-size: 15px; padding: 12px 16px; border-radius: 12px; }
+.form-durum.iyi { background: var(--yesil-acik); color: #2f7a2c; }
+.form-durum.kotu { background: #fdecec; color: #b42318; }
+
+.il-ust { padding-top: 56px; }
+.il-kartlar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.il-kart { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 28px; border-radius: var(--r-buyuk); background: #fff; box-shadow: var(--golge); transition: transform 0.4s var(--gecis), box-shadow 0.4s var(--gecis); }
+a.il-kart:hover { transform: translateY(-4px); box-shadow: var(--golge-buyuk); }
+.il-ikon { width: 48px; height: 48px; border-radius: 14px; background: var(--mavi-acik); color: var(--mavi); display: grid; place-items: center; margin-bottom: 28px; }
+.il-ikon svg { width: 22px; height: 22px; }
+.il-ad { font-size: 14px; color: var(--soluk); }
+.il-deger { font-family: var(--baslik-font); font-weight: 600; font-size: 18px; color: var(--lacivert); line-height: 1.4; flex: 1; }
+.il-kart .ok-baglanti { margin-top: 12px; font-size: 14px; }
+.il-form-bolum { padding-top: 0; }
+.il-form-ic { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.il-form-kutu { background: #fff; border-radius: var(--r-buyuk); padding: clamp(28px, 4vw, 52px); box-shadow: var(--golge); }
+.il-form-kutu h2 { font-size: clamp(28px, 2.6vw, 36px); }
+.il-aciklama { color: var(--soluk); margin: 14px 0 32px; }
+.il-harita { border-radius: var(--r-buyuk); overflow: hidden; min-height: 480px; background: var(--zemin-2); }
+.il-harita iframe { width: 100%; height: 100%; min-height: 480px; border: 0; filter: grayscale(0.6) contrast(1.05); }
+
+.form { display: grid; gap: 18px; }
+.form-ikili { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.form label { display: grid; gap: 8px; font-size: 14px; font-weight: 500; color: var(--lacivert); }
+.form input, .form textarea { font: inherit; font-size: 16px; color: var(--metin); width: 100%; padding: 14px 16px; border-radius: 14px; border: 1px solid var(--cizgi); background: var(--zemin); transition: border-color 0.2s, background 0.2s, box-shadow 0.2s; }
+.form input:focus, .form textarea:focus { outline: 0; border-color: var(--mavi); background: #fff; box-shadow: 0 0 0 4px rgba(0, 101, 161, 0.12); }
+.form textarea { resize: vertical; }
+
+.bulunamadi { padding: 220px 0 160px; }
+.bulunamadi h1 { font-size: clamp(40px, 6vw, 80px); max-width: 14ch; }
+.bulunamadi p { color: var(--soluk); margin: 20px 0 36px; font-size: 19px; }
+
+@media (max-width: 1100px) {
+  .hk-degerler, .il-kartlar { grid-template-columns: repeat(2, 1fr); }
+  .rf-izgara { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 860px) {
+  .hk-hikaye, .hk-ikili, .kr-ic, .il-form-ic { grid-template-columns: 1fr; }
+  .hk-sayilar { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .hk-degerler, .il-kartlar, .form-ikili { grid-template-columns: 1fr; }
+  .rf-izgara { grid-template-columns: repeat(2, 1fr); }
+  .rf-logo { padding: 16px; }
+}

@@ -1,0 +1,40 @@
+/* Çözümlerimiz ve çözüm detay sayfaları */
+.cz-hizli { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 36px; }
+.cz-hizli .cip { height: 38px; padding: 0 16px; font-size: 14px; background: #fff; border: 1px solid var(--cizgi); transition: border-color 0.2s, color 0.2s; }
+.cz-hizli .cip:hover { border-color: var(--mavi); color: var(--mavi); }
+.cz-liste { display: grid; gap: clamp(64px, 8vw, 120px); }
+.cz-satir { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(36px, 6vw, 96px); align-items: center; scroll-margin-top: 120px; }
+.cz-satir.ters .cz-foto { order: 2; }
+.cz-foto { aspect-ratio: 4 / 3; }
+.cz-foto:hover img { transform: scale(1.03); }
+.cz-metin { display: grid; gap: 18px; justify-items: start; }
+.cz-no { font-family: var(--baslik-font); font-size: 15px; font-weight: 700; color: var(--mavi); }
+.cz-metin h2 { font-size: clamp(32px, 3.4vw, 48px); }
+.cz-kisa { color: var(--soluk); font-size: 18px; }
+.cz-metin .onay-liste { margin: 10px 0 14px; }
+
+.cd-ic { display: grid; grid-template-columns: 400px 1fr; gap: clamp(40px, 6vw, 96px); align-items: start; }
+.cd-yan { position: sticky; top: 112px; }
+.cd-kutu { background: #fff; border-radius: var(--r-buyuk); padding: 36px; box-shadow: var(--golge); display: grid; gap: 24px; }
+.cd-kutu h2 { font-size: 22px; }
+.cd-kutu .dugme { justify-content: center; }
+.cd-metin { display: grid; gap: 22px; font-size: 18px; color: #39414f; max-width: 760px; }
+.cd-metin p.giris { font-family: var(--baslik-font); font-size: clamp(22px, 2vw, 28px); line-height: 1.45; color: var(--lacivert); font-weight: 500; letter-spacing: -0.015em; }
+.cd-ek { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 6vw, 96px); align-items: center; }
+.cd-ek-foto { aspect-ratio: 4 / 3; }
+.cd-genis-foto { aspect-ratio: 21 / 9; }
+.cd-diger { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+.cd-diger-kart { display: flex; flex-direction: column; background: #fff; border-radius: var(--r); overflow: hidden; box-shadow: var(--golge); position: relative; height: 100%; transition: transform 0.4s var(--gecis), box-shadow 0.4s var(--gecis); }
+.cd-diger-kart:hover { transform: translateY(-4px); box-shadow: var(--golge-buyuk); }
+.cd-diger-kart img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
+.cd-diger-kart > span { padding: 18px 20px 22px; display: grid; gap: 4px; }
+.cd-diger-kart small { color: var(--mavi); font-weight: 600; font-size: 12px; }
+.cd-diger-kart b { font-family: var(--baslik-font); color: var(--lacivert); font-size: 17px; line-height: 1.25; padding-right: 22px; }
+.cd-diger-ok { position: absolute; right: 18px; bottom: 24px; width: 18px; height: 18px; color: var(--mavi); }
+
+@media (max-width: 1100px) { .cd-diger { grid-template-columns: repeat(3, 1fr); } .cd-ic { grid-template-columns: 1fr; } .cd-yan { position: static; order: 2; } }
+@media (max-width: 860px) {
+  .cz-satir, .cd-ek { grid-template-columns: 1fr; }
+  .cz-satir.ters .cz-foto { order: 0; }
+}
+@media (max-width: 560px) { .cd-diger { grid-template-columns: 1fr 1fr; } .cd-genis-foto { aspect-ratio: 4 / 3; } }
